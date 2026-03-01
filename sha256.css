@@ -1,0 +1,71 @@
+* {
+  font-family: 'Roboto Mono', 'Noto Sans TC', 'Lato', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: salmon;
+}
+
+h1 {
+  text-align: center;
+}
+
+div {
+  text-align: center;
+}
+
+textarea {
+  resize: none;
+}
+
+#input {
+  width: 530px;
+  background-color: bisque;
+}
+
+#input::placeholder {
+  font-size: 30px;
+  color: #999;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#output {
+  width: 530px;
+  height: 23px;
+  margin: 25px 0;
+  background-color: gray;
+  color: white;
+  text-align: center;
+  caret-color: transparent;
+}
+
+#output:focus {
+  outline: none;
+}
+
+#output::placeholder {
+  color: white;
+}
+
+.buttonContainer {
+  width: 530px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  width: 100%;
+}
+
+.copyButton {
+  margin-right: 10px;
+}
+
+.resetButton {
+  margin-left: 10px;
+}

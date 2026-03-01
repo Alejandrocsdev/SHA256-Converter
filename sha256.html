@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sha256</title>
+    <link rel="stylesheet" href="sha256.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;1,700&family=Noto+Sans+TC:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>SHA256</h1>
+      <div class="inputContainer">
+        <textarea
+          name="input"
+          id="input"
+          placeholder="Input"
+          cols="30"
+          rows="10"
+        ></textarea>
+      </div>
+      <div>
+        <textarea
+          readonly
+          name="output"
+          id="output"
+          placeholder="Output"
+          cols="30"
+          rows="10"
+        ></textarea>
+      </div>
+      <div class="buttonContainer">
+        <button class="copyButton">COPY</button>
+        <button class="resetButton">RESET</button>
+      </div>
+    </div>
+    <script src="sha256.js"></script>
+  </body>
+</html>
